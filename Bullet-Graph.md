@@ -21,4 +21,6 @@ Will generate the following diagram:
 
 ![Example Bullet Graph](/mtorchiano/MTkR/blob/master/images/Bulletgraph.png)
 
+The code can be found in the [Graphs](/mtorchiano/MTkR/tree/master/Graphs) folder.
+
 Note: this page was originally published as a blog post [Bullet Graph in R](https://mtorchiano.wordpress.com/2014/12/20/bullet-graph-an-implementation-in-r/) on my own blog.
