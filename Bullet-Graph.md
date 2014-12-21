@@ -17,4 +17,6 @@ The function `bulletgraph()` provides a simple interface to plot a bullet graph,
     bulletgraph(x=270,ref=260,limits=c(0,200,250,300),
             name= "Revenue 2005 YTD",subname="(U.S. $ in thousands)")
 
-![Example Bullet Graph](~/images/BulletGraph.png)
+Will generate the following diagram:
+
+![Example Bullet Graph](/mtorchiano/MTkR/blob/master/images/Bulletgraph.png)
