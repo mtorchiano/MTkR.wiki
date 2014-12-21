@@ -2,7 +2,7 @@
 
 In summary a bullet graph is a variation of a bar graph with additional references that consist of a thick line that represents the reference point (e.g. benchmark, goal, or previous value) and a background that identifies three levels (e.g. Low-Medium-High, Bad-Average-Good, etc.).
 
-The figure below illustrates the main components, though a complete specification is available on Few’s web site.
+The figure below illustrates the main components, though a [complete specification](http://www.perceptualedge.com/articles/misc/Bullet_Graph_Design_Spec.pdf) is available on Few’s web site.
 
 ![Annotated Bullet Graph example](http://upload.wikimedia.org/wikipedia/en/e/e1/Bullet_graph_labeled.png)
 
