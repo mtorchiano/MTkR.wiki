@@ -11,11 +11,12 @@ The function `bulletgraph()` provides a simple interface to plot a bullet graph,
     par(mfrow=c(2,1), mar=c(2,9,.1,1))
 
     bulletgraph(x=270,ref=260,limits=c(0,200,250,300),
-            name= "Revenue 2005 YTD",subname="(U.S. $ in thousands)",
-            colored=F)
+            name= "Revenue 2005 YTD",subname="(U.S. $ in thousands)")
 
     bulletgraph(x=270,ref=260,limits=c(0,200,250,300),
-            name= "Revenue 2005 YTD",subname="(U.S. $ in thousands)")
+            name= "Revenue 2005 YTD",subname="(U.S. $ in thousands)",
+            col="steelblue4",shades="firebrick")
+
 
 Will generate the following diagram:
 
